@@ -19,6 +19,7 @@ I am a student of the higher degree in Web Application Development (DAW) and I a
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
+
 ## Tech Stack
 
 [![Tech Stack](https://skillicons.dev/icons?i=html,css,js,java,mysql,git)](https://skillicons.dev)
