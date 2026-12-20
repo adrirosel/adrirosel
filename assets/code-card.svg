@@ -19,7 +19,7 @@
   <text x="20" y="86" class="l" style="animation-delay:.6s"><tspan class="k">const</tspan><tspan class="v"> adrian</tspan><tspan class="t"> = {</tspan></text>
   <text x="40" y="110" class="l" style="animation-delay:1s"><tspan class="p">estudio</tspan><tspan class="t">: </tspan><tspan class="s">"2º DAW"</tspan><tspan class="t">,</tspan></text>
   <text x="40" y="134" class="l" style="animation-delay:1.4s"><tspan class="p">rol</tspan><tspan class="t">: </tspan><tspan class="s">"Full-Stack junior"</tspan><tspan class="t">,</tspan></text>
-  <text x="40" y="158" class="l" style="animation-delay:1.8s"><tspan class="p">construyendo</tspan><tspan class="t">: </tspan><tspan class="s">"TriVault"</tspan><tspan class="t">,</tspan></text>
+  <text x="40" y="158" class="l" style="animation-delay:1.8s"><tspan class="p">construyendo</tspan><tspan class="t">: [</tspan><tspan class="s">"Intranet IES"</tspan><tspan class="t">, </tspan><tspan class="s">"TriVault"</tspan><tspan class="t">],</tspan></text>
   <text x="40" y="182" class="l" style="animation-delay:2.2s"><tspan class="p">aprendiendo</tspan><tspan class="t">: [</tspan><tspan class="s">"FastAPI"</tspan><tspan class="t">, </tspan><tspan class="s">"React"</tspan><tspan class="t">, </tspan><tspan class="s">"PHP"</tspan><tspan class="t">],</tspan></text>
   <text x="40" y="206" class="l" style="animation-delay:2.6s"><tspan class="p">aficiones</tspan><tspan class="t">: [</tspan><tspan class="s">"gimnasio"</tspan><tspan class="t">, </tspan><tspan class="s">"hostelería"</tspan><tspan class="t">],</tspan></text>
   <text x="20" y="230" class="l" style="animation-delay:3s"><tspan class="t">};</tspan></text>
