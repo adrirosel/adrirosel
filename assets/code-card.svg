@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250">
+  <defs>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; font-size: 14px; }
+    .l { opacity: 0; animation: in .4s ease-out forwards; }
+    .k { fill: #C792EA; } .v { fill: #82AAFF; } .p { fill: #7FDBCA; } .s { fill: #ECC48D; } .t { fill: #D6DEEB; } .c { fill: #637777; font-style: italic; }
+    .cur { fill: #38BDF8; animation: blink 1s steps(1) infinite; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect x="1" y="1" width="438" height="248" rx="12" fill="#011627" stroke="url(#border)" stroke-width="2"/>
+  <circle cx="22" cy="20" r="5.5" fill="#FF5F57"/><circle cx="40" cy="20" r="5.5" fill="#FEBC2E"/><circle cx="58" cy="20" r="5.5" fill="#28C840"/>
+  <text x="220" y="25" text-anchor="middle" class="c" style="font-style:normal;font-size:12px">adrian.js</text>
+  <text x="20" y="62" class="l" style="animation-delay:.2s"><tspan class="c">// Hola, gracias por pasarte</tspan></text>
+  <text x="20" y="86" class="l" style="animation-delay:.6s"><tspan class="k">const</tspan><tspan class="v"> adrian</tspan><tspan class="t"> = {</tspan></text>
+  <text x="40" y="110" class="l" style="animation-delay:1s"><tspan class="p">estudio</tspan><tspan class="t">: </tspan><tspan class="s">"2º DAW"</tspan><tspan class="t">,</tspan></text>
+  <text x="40" y="134" class="l" style="animation-delay:1.4s"><tspan class="p">rol</tspan><tspan class="t">: </tspan><tspan class="s">"Full-Stack junior"</tspan><tspan class="t">,</tspan></text>
+  <text x="40" y="158" class="l" style="animation-delay:1.8s"><tspan class="p">construyendo</tspan><tspan class="t">: </tspan><tspan class="s">"TriVault"</tspan><tspan class="t">,</tspan></text>
+  <text x="40" y="182" class="l" style="animation-delay:2.2s"><tspan class="p">aprendiendo</tspan><tspan class="t">: [</tspan><tspan class="s">"FastAPI"</tspan><tspan class="t">, </tspan><tspan class="s">"React"</tspan><tspan class="t">, </tspan><tspan class="s">"PHP"</tspan><tspan class="t">],</tspan></text>
+  <text x="40" y="206" class="l" style="animation-delay:2.6s"><tspan class="p">aficiones</tspan><tspan class="t">: [</tspan><tspan class="s">"gimnasio"</tspan><tspan class="t">, </tspan><tspan class="s">"hostelería"</tspan><tspan class="t">],</tspan></text>
+  <text x="20" y="230" class="l" style="animation-delay:3s"><tspan class="t">};</tspan></text>
+  <rect x="42" y="218" width="8" height="16" class="cur l" style="animation: in .4s 3s ease-out forwards, blink 1s 3.4s steps(1) infinite"/>
+</svg>

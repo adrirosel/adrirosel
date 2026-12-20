@@ -1,41 +1,114 @@
-
-# Adrian Rosel Martinez
-
-<p align="left">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&vCenter=true&width=550&lines=Web+Application+Development+Student;Junior+Developer;Constantly+learning+and+coding" alt="Typing SVG" />
+<!-- Cabecera -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:A78BFA&height=220&section=header&text=Adri%C3%A1n%20Rosel%20Mart%C3%ADnez&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Developer%20%C2%B7%20Estudiante%20de%202%C2%BA%20DAW&descSize=18&descAlignY=56" width="100%" alt="Adrián Rosel Martínez" />
 </p>
 
-
-## About Me
-
-I am a student of the higher degree in Web Application Development (DAW) and I am preparing to take the professional leap. I am passionate about building real solutions, understanding software architecture beneath the code, and continually learning.
-
-🏋 ️‍ Fun fact: When I'm not coding, you'll find me lifting weights at the gym or managing the chaos and stress of summer shifts as a waiter.
-
-## 📬 Get in touch
-
-<p align="left">
-  <a href="mailto:roselmartinezadrian@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Construyendo+soluciones+a+problemas+reales;Backend+con+Python+%26+FastAPI;Frontend+con+React+%2B+TypeScript;Siempre+aprendiendo+algo+nuevo" alt="Construyendo soluciones a problemas reales" />
 </p>
 
-## Tech Stack
+<p align="center">
+  <img src="https://img.shields.io/badge/2%C2%BA%20DAW-Estudiante-38BDF8?style=flat-square&labelColor=011627" alt="Estudiante de 2º DAW" />
+  <img src="https://img.shields.io/badge/Full--Stack-Junior-A78BFA?style=flat-square&labelColor=011627" alt="Full-Stack junior" />
+  <img src="https://komarev.com/ghpvc/?username=adrirosel&label=Visitas&color=38BDF8&style=flat-square&labelColor=011627" alt="Visitas al perfil" />
+</p>
 
-[![Tech Stack](https://skillicons.dev/icons?i=html,css,js,java,mysql,git)](https://skillicons.dev)
+<!-- Sobre mí -->
+<h2><img src="assets/icons/user.svg" width="26" align="top" alt="" /> Sobre mí</h2>
 
-🌱 **Currently learning:** Advanced backend architecture concepts and preparing for my 2nd year of DAW.
-## Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>Estudio <b>2º de Desarrollo de Aplicaciones Web (DAW)</b>. Me gusta construir soluciones a problemas reales y entender la arquitectura que hay detrás del código, no solo hacer que funcione.</p>
+      <p><img src="assets/icons/code.svg" width="18" align="top" alt="" /> Ahora mismo trabajo en <b>TriVault</b>, una app Full-Stack de finanzas personales.</p>
+      <p><img src="assets/icons/sprout.svg" width="18" align="top" alt="" /> Estoy aprendiendo <b>FastAPI</b>, <b>PHP</b> y <b>React + TypeScript</b>.</p>
+      <p><img src="assets/icons/briefcase.svg" width="18" align="top" alt="" /> Los veranos trabajo de camarero, que me ha enseñado a trabajar bajo presión y a tratar con clientes.</p>
+      <p><img src="assets/icons/dumbbell.svg" width="18" align="top" alt="" /> Cuando no programo, estoy en el gimnasio.</p>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="assets/code-card.svg" width="100%" alt="const adrian = { estudio: '2º DAW', rol: 'Full-Stack junior', construyendo: 'TriVault' }" />
+    </td>
+  </tr>
+</table>
 
-### 💻 Portfolio
+<!-- Proyectos -->
+<h2><img src="assets/icons/rocket.svg" width="26" align="top" alt="" /> Proyectos</h2>
 
-**[Task Manager MVP](https://github.com/adrirosel/Lista-de-tareas)**  
-A web application featuring a daily streak system, data persistence (`localStorage`), dynamic DOM manipulation, and date validation. Built entirely with Vanilla JS, HTML5, and CSS3.
-## 📊 GitHub Activity
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="assets/icons/wallet.svg" width="22" align="top" alt="" /> TriVault</h3>
+      <img src="https://img.shields.io/badge/estado-en%20desarrollo-F59E0B?style=flat-square&labelColor=011627" alt="En desarrollo" />
+      <p>Gestor de finanzas personales que reparte el dinero en tres "cubos" (uso diario, emergencia e inversión), calcula cuánto poder adquisitivo se pierde por la inflación y sigue la rentabilidad real de fondos indexados.</p>
+      <p>API REST con autenticación JWT, migraciones con Alembic, dashboard con gráficos, PWA instalable, tests e integración continua.</p>
+      <p><img src="https://skillicons.dev/icons?i=python,fastapi,mysql,react,ts,tailwind,githubactions" height="34" alt="Python, FastAPI, MySQL, React, TypeScript, Tailwind CSS, GitHub Actions" /></p>
+      <a href="https://github.com/adrirosel/TriVault"><img src="https://img.shields.io/badge/C%C3%B3digo-011627?style=for-the-badge&logo=github&logoColor=white" alt="Código" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="assets/icons/tasks.svg" width="22" align="top" alt="" /> Gestor de tareas</h3>
+      <img src="https://img.shields.io/badge/estado-terminado-22C55E?style=flat-square&labelColor=011627" alt="Terminado" />
+      <p>Gestor de tareas y hábitos con categorías, prioridades, validación de fechas, buscador en tiempo real, modo oscuro y un sistema de rachas para mantener la constancia.</p>
+      <p>Los datos se guardan en <code>localStorage</code>, sin frameworks ni librerías.</p>
+      <p><img src="https://skillicons.dev/icons?i=html,css,js" height="34" alt="HTML, CSS, JavaScript" /></p>
+      <a href="https://github.com/adrirosel/Lista-de-tareas"><img src="https://img.shields.io/badge/C%C3%B3digo-011627?style=for-the-badge&logo=github&logoColor=white" alt="Código" /></a>
+      <a href="https://adrirosel.github.io/Lista-de-tareas/"><img src="https://img.shields.io/badge/Demo-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Demo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="assets/icons/film.svg" width="22" align="top" alt="" /> MovieLearnin'</h3>
+      <img src="https://img.shields.io/badge/estado-en%20desarrollo-F59E0B?style=flat-square&labelColor=011627" alt="En desarrollo" />
+      <p>Buscador de películas que consume la API de TMDB: muestra fichas detalladas, permite guardar favoritas y gestiona los estados de carga, los errores y las búsquedas sin resultados.</p>
+      <p><img src="https://skillicons.dev/icons?i=html,css,js" height="34" alt="HTML, CSS, JavaScript" />&nbsp;<img src="https://img.shields.io/badge/TMDB%20API-01B4E4?style=for-the-badge&logo=themoviedatabase&logoColor=white" height="34" alt="TMDB API" /></p>
+      <a href="https://github.com/adrirosel/MovieLearnin-"><img src="https://img.shields.io/badge/C%C3%B3digo-011627?style=for-the-badge&logo=github&logoColor=white" alt="Código" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="assets/icons/globe.svg" width="22" align="top" alt="" /> Página personal</h3>
+      <img src="https://img.shields.io/badge/estado-online-22C55E?style=flat-square&labelColor=011627" alt="Online" />
+      <p>Mi portfolio web: quién soy, qué sé hacer y qué me gusta. Sitio estático con tests, desplegado en GitHub Pages.</p>
+      <p><img src="https://skillicons.dev/icons?i=html,css,js,nodejs" height="34" alt="HTML, CSS, JavaScript, Node.js" /></p>
+      <a href="https://github.com/adrirosel/pagina-personal"><img src="https://img.shields.io/badge/C%C3%B3digo-011627?style=for-the-badge&logo=github&logoColor=white" alt="Código" /></a>
+      <a href="https://adrirosel.github.io/pagina-personal/"><img src="https://img.shields.io/badge/Web-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web" /></a>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <img src="https://ghstats.dev/api/card?username=adrirosel&theme=nightowl&hide_border=true&border_radius=23.5" alt="GitHub Stats" />
-  <img src="https://ghstats.dev/api/langs?username=adrirosel&theme=nightowl&hide_border=true&layout=donut_vertical" alt="Top Languages" />
-  <br><br>
-  <img src="https://ghstats.dev/api/sparkline?username=adrirosel&theme=nightowl&days=30&width=320&height=80&hide_border=true&border_radius=10" alt="Contribution Sparkline" />
-</div>
+<!-- Tecnologías -->
+<h2><img src="assets/icons/wrench.svg" width="26" align="top" alt="" /> Tecnologías</h2>
+
+<table>
+  <tr>
+    <td align="center" width="33%"><b>Frontend</b></td>
+    <td align="center" width="33%"><b>Backend y datos</b></td>
+    <td align="center" width="33%"><b>Herramientas</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind&perline=3" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,php,java,mysql,postgres&perline=3" alt="Python, FastAPI, PHP, Java, MySQL, PostgreSQL" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,linux,nodejs&perline=3" alt="Git, GitHub, GitHub Actions, VS Code, Linux, Node.js" /></td>
+  </tr>
+</table>
+
+<!-- Actividad -->
+<h2><img src="assets/icons/activity.svg" width="26" align="top" alt="" /> Actividad</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adrirosel/adrirosel/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adrirosel/adrirosel/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/adrirosel/adrirosel/output/github-snake.svg" width="100%" alt="Serpiente que recorre mi gráfico de contribuciones" />
+  </picture>
+</p>
+
+<!-- Contacto -->
+<h2><img src="assets/icons/mail.svg" width="26" align="top" alt="" /> Contacto</h2>
+
+<p align="center">
+  <a href="https://adrirosel.github.io/pagina-personal/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:roselmartinezadrian@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<!-- Pie -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:A78BFA&height=120&section=footer" width="100%" alt="" />
+</p>
